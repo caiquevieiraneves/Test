@@ -1,7 +1,39 @@
 <head>
     <title>Test</title>
 </head>
-
+    
 <body>
-    <p>Hello world.</p>
+    <div class="base">
+        <div class="a"></div>
+        <div class="b"></div>
+        <div class="a"></div>
+        <div class="b"></div>
+        <div class="a"></div>
+        <div class="b"></div>
+    </div>
 </body>
+
+<style>
+    body{
+        margin: 20px;
+    }
+    .base{
+        display: flex;
+        flex-direction: column;
+        width: 400px;
+        height: 300px;
+        background-color: antiquewhite;
+        flex-wrap: wrap;
+
+    }
+    .a{
+        background-color: black;
+        width: 100px;
+        height: 100px;
+    }
+    .b{
+        background-color: gray;
+        
+        height: 100px;
+    }
+</style>
